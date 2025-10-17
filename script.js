@@ -1,14 +1,20 @@
 //your JS code here. If required.
-for(int i=1; i<=100; i++) {
-	if(i%3 == 0 && i%5 == 0) {
-		alert('FizzBuzz\n');
-	}
-	else if(i%5 == 0) {
-		alert('Buzz\n');
-	}
-    else if(i%3 == 0) {
-		alert('fizz\n');
-	}
-	alert(n);
+function fizzBuzzAlert(limit) {
+  let result = "";
+  for (let i = 1; i <= limit; i++) {
+    if (i % 3 === 0 && i % 5 === 0) {
+      result += "FizzBuzz";
+    } else if (i % 3 === 0) {
+      result += "Fizz";
+    } else if (i % 5 === 0) {
+      result += "Buzz";
+    } else {
+      result += i;
+    }
+    if (i !== limit) {
+      result += "\n";
+    }
+  }
+  alert(result);
 }
 
